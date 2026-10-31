@@ -18,7 +18,7 @@
   justify-content: space-between;
   align-items: center;
   gap: var(--space-5);
-  padding: var(--space-5) 0;
+  padding: 14px 0;
   text-decoration: none;
   transition: background-color var(--duration-fast);
 }
@@ -60,7 +60,7 @@
 .writing-footer {
   display: flex;
   gap: var(--space-5);
-  margin-top: var(--space-6);
+  margin-top: var(--space-4);
 }
 
 .writing-all-link {

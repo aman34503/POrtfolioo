@@ -148,20 +148,73 @@ export const SocialLinks = {
   email: "aman34503@gmail.com",
   resume: "https://drive.google.com/file/d/1C_Zgycn3VTbuVPSLMEdtiTSddM3EiT86/view?usp=sharing",
   calendar: "https://cal.com/aman-shrivastava",
-  spotify: "https://open.spotify.com/user/aman34503",
+  spotify: "https://open.spotify.com/track/1pLpEdOWbZvbX1s6gOizQC?autoplay_ok=1",
 };
 
 export const CurrentlyData = {
   status: "building & shipping",
   building: "AI-driven workflows & web apps",
   reading: "Designing Data-Intensive Applications",
-  listening: "Lo-fi & Indie Hip-hop",
+  listening: "RED · Seedhe Maut, Hisab",
 };
 
-export const SpotifyData = {
-  track: "Nights",
-  artist: "Frank Ocean",
-  album: "Blonde",
-  spotifyUrl: "https://open.spotify.com/track/7eqoqGkKwgOaW1Jhfn91Pf",
-  embedUri: "https://open.spotify.com/embed/track/7eqoqGkKwgOaW1Jhfn91Pf?utm_source=generator&theme=0",
-};
+export const SeedheMautTracks = [
+  {
+    id: "1pLpEdOWbZvbX1s6gOizQC",
+    track: "RED",
+    artist: "Seedhe Maut, Hisab",
+    album: "Kshama",
+    year: "2024",
+    albumArt: "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02eb9b66dd59981e18656a7da8",
+    spotifyUrl: "https://open.spotify.com/track/1pLpEdOWbZvbX1s6gOizQC?autoplay_ok=1",
+    embedUri: "https://open.spotify.com/embed/track/1pLpEdOWbZvbX1s6gOizQC?utm_source=generator&theme=0",
+    tag: "on repeat",
+  },
+  {
+    id: "4xj9pCtTgyGHpeALUzgxll",
+    track: "Namastute",
+    artist: "Seedhe Maut",
+    album: "Nayaab",
+    year: "2022",
+    albumArt: "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d65e2670b7176415b9d88a59",
+    spotifyUrl: "https://open.spotify.com/track/4xj9pCtTgyGHpeALUzgxll",
+    embedUri: "https://open.spotify.com/embed/track/4xj9pCtTgyGHpeALUzgxll?utm_source=generator&theme=0",
+    tag: "wall poster",
+  },
+  {
+    id: "2HIQKpI6qxrU8LjDLHmbSb",
+    track: "11K",
+    artist: "Seedhe Maut",
+    album: "Lunch Break",
+    year: "2023",
+    albumArt: "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025721f99bbf7cb1f2438ac995",
+    spotifyUrl: "https://open.spotify.com/track/2HIQKpI6qxrU8LjDLHmbSb",
+    embedUri: "https://open.spotify.com/embed/track/2HIQKpI6qxrU8LjDLHmbSb?utm_source=generator&theme=0",
+    tag: "banger",
+  },
+  {
+    id: "3syqe1nnZ4eHjhsc0qM5UW",
+    track: "Naksha",
+    artist: "Seedhe Maut, Sez on the Beat",
+    album: "Bayaan",
+    year: "2018",
+    albumArt: "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029750614dd177fa9137726f07",
+    spotifyUrl: "https://open.spotify.com/track/3syqe1nnZ4eHjhsc0qM5UW",
+    embedUri: "https://open.spotify.com/embed/track/3syqe1nnZ4eHjhsc0qM5UW?utm_source=generator&theme=0",
+    tag: "classic",
+  },
+  {
+    id: "4EwcdAAjAQT2ZjDcH9PPoB",
+    track: "Khoj",
+    artist: "Seedhe Maut",
+    album: "Nayaab",
+    year: "2022",
+    albumArt: "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ad79606a0336c826eda6e592",
+    spotifyUrl: "https://open.spotify.com/track/4EwcdAAjAQT2ZjDcH9PPoB",
+    embedUri: "https://open.spotify.com/embed/track/4EwcdAAjAQT2ZjDcH9PPoB?utm_source=generator&theme=0",
+    tag: "deep cut",
+  },
+];
+
+export const SpotifyData = SeedheMautTracks[0];
+

@@ -21,14 +21,16 @@ const Footer = () => {
           <div className="footer-col">
             <span className="footer-label">colophon</span>
             <span className="footer-value">
-              set in instrument serif, jetbrains mono & inter.{" "}
+              set in <span className="colophon-font colophon-serif">instrument serif</span>,{" "}
+              <span className="colophon-font colophon-mono">jetbrains mono</span> &{" "}
+              <span className="colophon-font colophon-sans">inter</span>.{" "}
               <span
                 className="footer-easter-egg"
                 onMouseEnter={() => setEasterEgg(true)}
                 onMouseLeave={() => setEasterEgg(false)}
                 role="presentation"
               >
-                {easterEgg ? "yes, every pixel." : "built by me, obviously."}
+                {easterEgg ? '"yes, every pixel."' : '"built by me, obviously."'}
               </span>
             </span>
           </div>

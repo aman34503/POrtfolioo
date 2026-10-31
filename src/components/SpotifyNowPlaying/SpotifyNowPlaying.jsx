@@ -11,12 +11,12 @@ const SpotifyNowPlaying = ({ compact = false }) => {
     setIsPlaying((prev) => !prev);
   };
   const data = SpotifyData || {
-    track: "Nights",
-    artist: "Frank Ocean",
-    album: "Blonde",
-    albumArt: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=120&auto=format&fit=crop&q=80",
-    spotifyUrl: "https://open.spotify.com/track/7eqoqGkKwgOaW1Jhfn91Pf",
-    embedUri: "https://open.spotify.com/embed/track/7eqoqGkKwgOaW1Jhfn91Pf?utm_source=generator&theme=0",
+    track: "RED",
+    artist: "Seedhe Maut, Hisab",
+    album: "Kshama",
+    albumArt: "https://i.scdn.co/image/ab67616d0000b273eb9b66dd59981e18656a7da8",
+    spotifyUrl: "https://open.spotify.com/track/1pLpEdOWbZvbX1s6gOizQC?autoplay_ok=1",
+    embedUri: "https://open.spotify.com/embed/track/1pLpEdOWbZvbX1s6gOizQC?utm_source=generator&theme=0",
   };
 
   return (

@@ -1,51 +1,106 @@
-/* ── Custom cursor ── */
-.custom-cursor {
+/* ── Custom cursor: precision dot & smooth ring ── */
+.custom-cursor-dot,
+.custom-cursor-ring {
   position: fixed;
-  top: -5px;
-  left: -5px;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  border: 1.5px solid var(--text);
+  top: 0;
+  left: 0;
   pointer-events: none;
-  z-index: 10000;
-  transition: width var(--duration-fast) var(--ease-out),
-              height var(--duration-fast) var(--ease-out),
-              top var(--duration-fast) var(--ease-out),
-              left var(--duration-fast) var(--ease-out),
-              border-color var(--duration-fast);
-  mix-blend-mode: difference;
+  z-index: 99999;
+  border-radius: 50%;
+  will-change: transform;
+  opacity: 0;
+  transition: opacity 0.2s ease, width 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              height 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              margin 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              background-color 0.2s ease,
+              border-color 0.2s ease,
+              box-shadow 0.2s ease;
 }
 
-.custom-cursor--hover {
-  width: 28px;
-  height: 28px;
-  top: -14px;
-  left: -14px;
+/* ── Center precision dot: high contrast, sharp & visible ── */
+.custom-cursor-dot {
+  width: 7px;
+  height: 7px;
+  margin-top: -3.5px;
+  margin-left: -3.5px;
+  background-color: #1a1a1a;
+  box-shadow: 0 0 0 1.5px #f2f0eb, 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.custom-cursor-dot--hover {
+  width: 9px;
+  height: 9px;
+  margin-top: -4.5px;
+  margin-left: -4.5px;
+  background-color: var(--accent);
+  box-shadow: 0 0 0 2px #f2f0eb, 0 0 8px rgba(72, 101, 129, 0.5);
+}
+
+/* ── Outer trailing ring ── */
+.custom-cursor-ring {
+  width: 26px;
+  height: 26px;
+  margin-top: -13px;
+  margin-left: -13px;
+  border: 1.5px solid rgba(26, 26, 26, 0.4);
+  background-color: rgba(72, 101, 129, 0.08);
+}
+
+.custom-cursor-ring--hover {
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  margin-left: -22px;
   border-color: var(--accent);
+  background-color: rgba(72, 101, 129, 0.16);
+  box-shadow: 0 0 14px rgba(72, 101, 129, 0.25);
 }
 
-/* Hide default cursor when custom is active */
+/* ── Dark theme contrast boost ── */
+html[data-theme="dark"] .custom-cursor-dot {
+  background-color: #ffffff;
+  box-shadow: 0 0 0 1.5px #141414, 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+html[data-theme="dark"] .custom-cursor-dot--hover {
+  background-color: var(--accent);
+  box-shadow: 0 0 0 2px #141414, 0 0 10px var(--accent);
+}
+
+html[data-theme="dark"] .custom-cursor-ring {
+  border-color: rgba(255, 255, 255, 0.5);
+  background-color: rgba(143, 163, 179, 0.12);
+}
+
+html[data-theme="dark"] .custom-cursor-ring--hover {
+  border-color: var(--accent);
+  background-color: rgba(143, 163, 179, 0.25);
+  box-shadow: 0 0 16px rgba(143, 163, 179, 0.35);
+}
+
+/* ── Hide native cursor on desktop where custom cursor operates ── */
 @media (pointer: fine) {
   body {
     cursor: none;
   }
 
-  a, button, [role="button"], input, textarea, select {
+  a, button, [role="button"], select {
     cursor: none;
+  }
+
+  input, textarea {
+    cursor: text;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .custom-cursor {
-    display: none;
+/* ── Accessibility: fallback for touch and reduced motion ── */
+@media (prefers-reduced-motion: reduce), (pointer: coarse) {
+  .custom-cursor-dot,
+  .custom-cursor-ring {
+    display: none !important;
   }
 
-  body {
-    cursor: auto !important;
-  }
-
-  a, button, [role="button"], input, textarea, select {
+  body, a, button, [role="button"], input, textarea, select {
     cursor: auto !important;
   }
 }
