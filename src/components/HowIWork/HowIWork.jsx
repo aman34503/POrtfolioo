@@ -2,11 +2,11 @@ import React from "react";
 import "./HowIWork.css";
 
 const steps = [
-  { label: "scope", note: "understand the problem" },
-  { label: "build", note: null },
-  { label: "ship", note: null },
-  { label: "automate", note: null },
-  { label: "maintain", note: "keep it running" },
+  { num: "01", label: "scope", note: "understand the problem" },
+  { num: "02", label: "build", note: "clean architecture" },
+  { num: "03", label: "ship", note: "fast & reliable" },
+  { num: "04", label: "automate", note: "workflows & ai" },
+  { num: "05", label: "maintain", note: "keep it running" },
 ];
 
 const HowIWork = () => {
@@ -14,26 +14,24 @@ const HowIWork = () => {
     <section className="section how-i-work" id="process" aria-labelledby="process-heading">
       <div className="page-inner">
         <span className="section-number">06</span>
-        <h2 className="section-heading" id="process-heading">how i work</h2>
-
-        <div className="process-stepper" role="list">
-          {steps.map((step, i) => (
-            <div key={step.label} className="process-step" role="listitem">
-              <span className="process-label">{step.label}</span>
-              {step.note && (
-                <span className="process-note">{step.note}</span>
-              )}
-              {i < steps.length - 1 && (
-                <span className="process-connector" aria-hidden="true">—</span>
-              )}
-            </div>
-          ))}
+        <div className="process-header-row">
+          <h2 className="section-heading" id="process-heading">how i work</h2>
+          <p className="process-aside">
+            most projects don't need all five steps — when they do, you only need one person.
+          </p>
         </div>
 
-        <p className="process-aside">
-          <span className="process-aside-marker" aria-hidden="true">*</span>
-          most projects don't need all five steps. but when they do, you only need one person.
-        </p>
+        <ol className="process-grid">
+          {steps.map((step) => (
+            <li key={step.label} className="process-cell">
+              <div className="process-head">
+                <span className="process-num">{step.num}</span>
+                <span className="process-label">{step.label}</span>
+              </div>
+              <span className="process-note">{step.note}</span>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   );

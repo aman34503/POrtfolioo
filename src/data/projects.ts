@@ -5,6 +5,7 @@ export interface ProjectItem {
   title: string;
   client: string;
   group: string;
+  impact?: string;
   summary: string;
   highlights: string[];
   details: string[];

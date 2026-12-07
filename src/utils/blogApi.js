@@ -2,7 +2,7 @@
  * Blog API - Hashnode fetch with local JSON fallback
  * Set HASHNODE_HOST in env or pass to fetchPosts(host)
  */
-const HASHNODE_HOST = "aman04.hashnode.dev";
+const HASHNODE_HOST = "aman004.hashnode.dev";
 
 const HASHNODE_QUERY = `
   query PostsByPublication($host: String!, $first: Int!) {

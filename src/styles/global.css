@@ -22,6 +22,8 @@ body {
   font-family: var(--font-body);
   font-size: var(--text-body);
   line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-normal);
+  text-rendering: optimizeLegibility;
   color: var(--text);
   background-color: var(--bg);
   transition: background-color var(--duration-normal) var(--ease-out),
@@ -147,8 +149,10 @@ h1, h2, h3, h4, h5, h6 {
 .section-heading {
   font-family: var(--font-display);
   font-size: var(--text-h2);
+  font-weight: 400;
+  font-optical-sizing: auto;
   letter-spacing: var(--tracking-tight);
-  margin-bottom: var(--space-5);
+  margin-bottom: var(--space-4);
   color: var(--text);
 }
 
@@ -167,7 +171,7 @@ h1, h2, h3, h4, h5, h6 {
 /* ── Responsive helpers ── */
 @media (max-width: 768px) {
   .section {
-    padding: var(--space-8) 0;
+    padding: var(--space-7) 0;
   }
 
   .hide-mobile {

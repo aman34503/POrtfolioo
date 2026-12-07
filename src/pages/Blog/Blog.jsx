@@ -78,7 +78,7 @@ const Blog = () => {
 
           <div className="blog-ext">
             <a
-              href="https://aman04.hashnode.dev"
+              href="https://aman004.hashnode.dev/"
               target="_blank"
               rel="noopener noreferrer"
               className="blog-ext-link"

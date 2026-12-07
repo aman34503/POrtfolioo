@@ -12,7 +12,8 @@ export const projects = [
     title: "AI-Powered Travel Portal",
     client: "valiun ventures",
     group: "valiun ventures",
-    summary: "AI-driven travel platform for intelligent destination discovery, personalized trip planning, and seamless API recommendations.",
+    impact: "ai trip discovery",
+    summary: "AI travel platform powering destination discovery, preference matching, and personalized trip planning.",
     highlights: [
       "Built reusable component architecture and dynamic interfaces for personalized trip discovery.",
       "Integrated external travel APIs and AI capabilities to power real-time recommendation workflows.",
@@ -40,7 +41,8 @@ export const projects = [
     title: "BigQuery Analytics Dashboard",
     client: "valiun ventures",
     group: "valiun ventures",
-    summary: "Data-driven analytics dashboard querying and visualizing large BigQuery datasets for real-time business reporting.",
+    impact: "sql · bigquery bi",
+    summary: "Business intelligence dashboard querying and aggregating large Google BigQuery datasets into live KPIs.",
     highlights: [
       "Wrote optimized SQL queries to aggregate, filter, and transform large datasets on Google BigQuery.",
       "Engineered KPI metric cards and dynamic visualization components connected to backend data sources.",
@@ -68,7 +70,8 @@ export const projects = [
     title: "Travel Website Development",
     client: "valiun ventures",
     group: "valiun ventures",
-    summary: "Responsive, component-driven travel website featuring dynamic content sections, REST API data rendering, and cross-device optimization.",
+    impact: "responsive · api-driven",
+    summary: "Component-driven travel website with dynamic API rendering and cross-browser mobile optimization.",
     highlights: [
       "Architected responsive layouts and interactive components using modern CSS and component-based patterns.",
       "Integrated REST APIs for dynamic data rendering and optimized performance across mobile devices.",
@@ -99,7 +102,8 @@ export const projects = [
     title: "AI-Powered Investor Statement Generation Agent",
     client: "independent",
     group: "independent freelance",
-    summary: "Automated investor statement pipeline using n8n and LangChain agents to process CSVs, flag anomalies, and generate PDFs.",
+    impact: "92 mappings fixed · 497 records",
+    summary: "LangChain & n8n pipeline resolving multi-fund investor conflicts, flagging anomalies, and generating approved PDFs.",
     highlights: [
       "Eliminated 92 previously unreachable investor mappings across 497 configuration records with compound-key matching.",
       "Engineered n8n and LangChain agent workflow with human-in-the-loop approval before document generation.",
@@ -130,7 +134,8 @@ export const projects = [
     title: "Automated Document Generation Platform (Slack Bot)",
     client: "independent",
     group: "independent freelance",
-    summary: "Slack-integrated batch document generator transforming DOCX templates and CSV data into personalized PDFs asynchronously.",
+    impact: "async batch · slack + docker",
+    summary: "Non-blocking Slack bot converting DOCX templates and CSV data into secured PDFs with injection guards.",
     highlights: [
       "Engineered async batch processing via Slack Bolt Socket Mode, Docxtemplater, and Gotenberg/LibreOffice.",
       "Implemented robust formula-injection protection, duplicate-header detection, and Google Drive storage.",
@@ -164,7 +169,8 @@ export const projects = [
     title: "AI-Powered Document Classification & Filing Agent",
     client: "independent",
     group: "independent freelance",
-    summary: "Automated legal document classification agent using Google Gemini to extract metadata and file PDFs to Egnyte.",
+    impact: "gemini ai · cloud run",
+    summary: "Gemini-powered legal notice classifier extracting borrower IDs and filing PDFs directly into Egnyte.",
     highlights: [
       "Leveraged Google Gemini to extract borrower info, loan IDs, document types, and confidence scores from PDFs.",
       "Integrated Gmail, Egnyte, and Google Sheets APIs with Cloud Run backends and human-in-the-loop safeguards.",
@@ -195,7 +201,8 @@ export const projects = [
     title: "Blue Sky Compliance & Regulatory Tracking Platform",
     client: "independent",
     group: "independent freelance",
-    summary: "Full-stack regulatory tracker automating Blue Sky filing obligations, deadlines, and fee tracking across jurisdictions.",
+    impact: "full-stack · turso + oauth",
+    summary: "Full-stack compliance platform automating regulatory filing obligations, deadlines, and fees across jurisdictions.",
     highlights: [
       "Automated obligation generation triggered by investor lifecycle events across configurable jurisdiction rule engines.",
       "Delivered interactive dashboards for overdue filings, deadlines, and fees with Turso/libSQL database.",
@@ -231,7 +238,8 @@ export const projects = [
     title: "End-to-End NDA Automation & eSignature Integration",
     client: "independent",
     group: "independent freelance",
-    summary: "Event-driven NDA workflow automating intake, dynamic PDF rendering, multi-party DocuSign routing, and cloud archiving.",
+    impact: "docusign v2.1 · webhooks",
+    summary: "Zero-touch NDA workflow automating Google Forms intake, DocuSign sequential routing, and cloud archival.",
     highlights: [
       "Integrated DocuSign REST API v2.1 with multi-signer sequential routing and anchor-based tab placement.",
       "Captured signature completions via DocuSign Connect webhooks, syncing executed PDFs to Egnyte and Drive.",
@@ -264,7 +272,8 @@ export const projects = [
     title: "Automated Loan Payoff Letter Generation System",
     client: "independent",
     group: "independent freelance",
-    summary: "Automated payoff letter generation pulling HubSpot CRM records, converting templates, and issuing secured links via Egnyte.",
+    impact: "hubspot v3/v4 · egnyte",
+    summary: "Event-driven n8n system generating loan payoff PDFs from HubSpot CRM with split-email secured links.",
     highlights: [
       "Resolved primary loan contacts and associations using HubSpot CRM APIs v3/v4 and custom HTTP nodes.",
       "Delivered secure Egnyte share links and passwords via separate dual-email notifications.",
@@ -296,7 +305,8 @@ export const projects = [
     title: "Investment Contact & Association Management Platform",
     client: "independent",
     group: "independent freelance",
-    summary: "HubSpot-integrated portal enabling investment contacts to review and update records with tokenized auth and diff approvals.",
+    impact: "hubspot v4 · diff approval",
+    summary: "Tokenized self-service portal letting contacts update HubSpot associations with diff detection and admin approval.",
     highlights: [
       "Architected token-based verification using cryptographically secure tokens and n8n Data Tables.",
       "Implemented change-detection diff generation with administrator approval stages prior to HubSpot CRM sync.",
@@ -329,7 +339,8 @@ export const projects = [
     title: "Automated Borrower Onboarding & Workflow Integration",
     client: "independent",
     group: "independent freelance",
-    summary: "Resilient borrower onboarding pipeline migrating legacy flows to n8n with SurveyMonkey webhooks and Asana orchestration.",
+    impact: "make.com → n8n rebuild",
+    summary: "Rebuilt failing onboarding pipelines in n8n, routing SurveyMonkey webhooks into Asana, Slack, and Egnyte.",
     highlights: [
       "Re-architected submission routing for new applications, amendments, and duplicate detection in n8n.",
       "Automated cross-platform synchronization across SurveyMonkey API v3, Asana tasks, Slack alerts, and Egnyte folders.",
@@ -360,7 +371,8 @@ export const projects = [
     title: "Google Keep Integration Using Remote MCP Server",
     client: "independent",
     group: "independent freelance",
-    summary: "Remote Model Context Protocol server on Cloud Run enabling AI assistants to securely search and read Keep notes.",
+    impact: "keyless mcp · cloud run",
+    summary: "Keyless remote MCP server on Cloud Run giving AI assistants user-scoped read access to Google Keep.",
     highlights: [
       "Developed custom MCP tools (list_notes, search_notes, get_note) using the Python MCP SDK.",
       "Engineered keyless authentication and user-level authorization on Google Cloud Run via IAM Credentials API.",
@@ -393,7 +405,8 @@ export const projects = [
     title: "n8n Workflow Security Audit & Automation Hardening",
     client: "independent",
     group: "independent freelance",
-    summary: "Comprehensive security audit and hardening across 14 enterprise n8n workflows, resolving 12 critical vulnerabilities.",
+    impact: "14 workflows · 12 fixes",
+    summary: "Hardened 14 production workflows, resolving 12 vulnerabilities across webhooks, secrets, and MCP tool exposure.",
     highlights: [
       "Audited 14 production workflows and remediated 12 security vulnerabilities across credentials, webhooks, and MCP tools.",
       "Implemented webhook Header Auth, spreadsheet formula-injection defenses, and least-privilege policies.",
@@ -425,7 +438,8 @@ export const projects = [
     title: "Egnyte API Integration & Cloud Storage Automation",
     client: "independent",
     group: "independent freelance",
-    summary: "Enterprise cloud storage automation integrating Egnyte REST APIs with n8n workflows and OAuth 2.0 security.",
+    impact: "oauth 2.0 · signed uploads",
+    summary: "Production Egnyte REST API & OAuth 2.0 integration patterns powering automated document storage and MCP exploration.",
     highlights: [
       "Built reusable n8n HTTP Request integrations and OAuth 2.0 token handling for Egnyte Public API.",
       "Resolved edge-case permission failures, signed upload URL operations, and evaluated remote MCP connectors.",

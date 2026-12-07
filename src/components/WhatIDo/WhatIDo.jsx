@@ -6,21 +6,21 @@ const WhatIDo = () => {
   return (
     <section className="section what-i-do" id="what-i-do" aria-labelledby="what-i-do-heading">
       <div className="page-inner">
-        <span className="section-number">02</span>
-        <h2 className="section-heading" id="what-i-do-heading">what i do</h2>
+        <div className="what-i-do-header">
+          <span className="section-number">02</span>
+          <h2 className="section-heading" id="what-i-do-heading">what i do</h2>
+        </div>
 
-        <ol className="services-list">
+        <ol className="services-grid">
           {ServicesData.map((service) => (
-            <li key={service.id} className="service-item">
-              <div className="service-left">
+            <li key={service.id} className="service-card">
+              <div className="service-head">
                 <span className="service-num">
                   {String(service.id).padStart(2, "0")}
                 </span>
-                <div className="service-info">
-                  <span className="service-title">{service.title}</span>
-                  <span className="service-desc">{service.description}</span>
-                </div>
+                <span className="service-title">{service.title}</span>
               </div>
+              <p className="service-desc">{service.description}</p>
               <span className="service-tools">
                 {service.tools.join(" · ")}
               </span>

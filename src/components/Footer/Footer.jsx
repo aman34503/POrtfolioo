@@ -21,9 +21,9 @@ const Footer = () => {
           <div className="footer-col">
             <span className="footer-label">colophon</span>
             <span className="footer-value">
-              set in <span className="colophon-font colophon-serif">instrument serif</span>,{" "}
+              set in <span className="colophon-font colophon-serif">newsreader</span>,{" "}
               <span className="colophon-font colophon-mono">jetbrains mono</span> &{" "}
-              <span className="colophon-font colophon-sans">inter</span>.{" "}
+              <span className="colophon-font colophon-sans">plus jakarta sans</span>.{" "}
               <span
                 className="footer-easter-egg"
                 onMouseEnter={() => setEasterEgg(true)}

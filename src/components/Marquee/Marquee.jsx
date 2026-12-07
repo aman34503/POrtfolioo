@@ -2,7 +2,7 @@ import React from "react";
 import "./Marquee.css";
 
 const Marquee = () => {
-  const text = "scope · build · ship · automate · maintain · write · repeat · ";
+  const text = "scope · build · ship · automate · maintain · write · repeat ·\u00A0";
   /* Duplicate for seamless loop */
   const content = text.repeat(6);
 

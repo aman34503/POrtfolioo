@@ -1,93 +1,140 @@
-/* ── How I Work ── */
-.process-stepper {
+/* ── How I Work (Minimal Hairline Grid matching What I Do) ── */
+.process-header-row {
   display: flex;
-  align-items: flex-start;
-  gap: 0;
+  align-items: flex-end;
+  justify-content: space-between;
   flex-wrap: wrap;
+  gap: var(--space-3);
   margin-bottom: var(--space-4);
 }
 
-.process-step {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  position: relative;
-}
-
-.process-label {
-  font-family: var(--font-mono);
-  font-size: var(--text-mono-label);
-  font-weight: 500;
-  color: var(--text);
-  letter-spacing: var(--tracking-wide);
-  padding: var(--space-2) var(--space-4);
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  background: var(--surface);
-  white-space: nowrap;
-  transition: color var(--duration-fast), border-color var(--duration-fast);
-}
-
-.process-step:hover .process-label {
-  color: var(--accent);
-  border-color: var(--accent);
-}
-
-.process-note {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  margin-top: var(--space-1);
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: var(--text-small);
-  color: var(--text-muted);
-  white-space: nowrap;
-}
-
-.process-connector {
-  color: var(--text-muted);
-  font-size: var(--text-xs);
-  margin: 0 var(--space-1);
-  flex-shrink: 0;
+.process-header-row .section-heading {
+  margin-bottom: 0;
 }
 
 .process-aside {
+  font-size: var(--text-xs);
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  margin: 0;
+  letter-spacing: var(--tracking-wide);
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.process-cell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4) var(--space-4) var(--space-4) 0;
+  border-right: 1px solid var(--border);
+  transition: background-color var(--duration-fast) var(--ease-out);
+}
+
+.process-cell:not(:first-child) {
+  padding-left: var(--space-4);
+}
+
+.process-cell:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.process-cell:hover {
+  background-color: var(--surface-hover);
+}
+
+.process-head {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+
+.process-num {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: var(--tracking-wide);
+  flex-shrink: 0;
+}
+
+.process-label {
   font-size: var(--text-small);
-  color: var(--text-secondary);
-  line-height: var(--leading-normal);
-  max-width: 520px;
-  padding-top: var(--space-4);
+  font-weight: 500;
+  color: var(--text);
+  transition: color var(--duration-fast) var(--ease-out);
 }
 
-.process-aside-marker {
+.process-cell:hover .process-label {
   color: var(--accent);
-  margin-right: var(--space-2);
 }
 
-/* ── Mobile: vertical stepper ── */
-@media (max-width: 640px) {
-  .process-stepper {
-    flex-direction: column;
-    gap: var(--space-3);
+.process-note {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+/* ── Tablet ── */
+@media (max-width: 900px) {
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .process-connector {
-    display: none;
+  .process-cell {
+    padding: var(--space-3) var(--space-4);
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
   }
 
-  .process-note {
-    position: static;
-    margin-top: var(--space-1);
-    display: block;
+  .process-cell:nth-child(odd) {
+    padding-left: 0;
   }
 
-  .process-step {
-    flex-direction: column;
+  .process-cell:nth-child(even) {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .process-cell:last-child {
+    grid-column: 1 / -1;
+    border-right: none;
+    border-bottom: none;
+    padding-left: 0;
+  }
+}
+
+/* ── Mobile ── */
+@media (max-width: 520px) {
+  .process-header-row {
     align-items: flex-start;
+    flex-direction: column;
   }
 
-  .process-label {
-    width: 100%;
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-cell,
+  .process-cell:not(:first-child),
+  .process-cell:nth-child(odd),
+  .process-cell:nth-child(even),
+  .process-cell:last-child {
+    grid-column: auto;
+    padding: var(--space-3) 0;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .process-cell:last-child {
+    border-bottom: none;
   }
 }

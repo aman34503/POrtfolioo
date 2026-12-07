@@ -59,7 +59,7 @@ const ContactBtn = (props) => {
         </p>
         <div className="resume-cta">
           <a
-            href="https://cal.com/aman-shrivastava-9g6y8y"
+            href="https://cal.com/aman-shrivastava-9g6y8y/30min"
             target="_blank"
             rel="noopener noreferrer"
             className="schedule-meet-btn"

@@ -48,7 +48,8 @@ const Hero = () => {
         <div className="hero-cover-gradient" />
       </div>
 
-      <div className="hero-grid">
+      <div className="page-inner hero-inner">
+        <div className="hero-grid">
         {/* ── Left Column: Bio, Heading & Actions ── */}
         <div className="hero-main">
           {/* Status pill row */}
@@ -185,44 +186,27 @@ const Hero = () => {
               </div>
             </div>
 
-            {/* ── Seedhe Maut Discography & Track Switcher ── */}
-            <div className="bento-sm-section">
-              <div className="bento-sm-header">
-                <span className="bento-sm-title">Seedhe Maut Rotation</span>
-                <span className="bento-sm-count">{SeedheMautTracks.length} tracks</span>
-              </div>
-              <div className="bento-sm-tracklist" role="list">
-                {SeedheMautTracks.map((t) => {
-                  const isCurrent = activeTrack.id === t.id;
-                  return (
-                    <button
-                      key={t.id}
-                      type="button"
-                      className={`bento-sm-track-btn ${isCurrent ? "active" : ""}`}
-                      onClick={() => {
-                        setActiveTrack(t);
-                        setShowPlayer(true);
-                      }}
-                      title={`Switch to ${t.track} (${t.album})`}
-                    >
-                      <span className="bento-sm-status">
-                        {isCurrent ? (
-                          <span className="bento-sm-bars">
-                            <span className="b-bar"></span>
-                            <span className="b-bar"></span>
-                            <span className="b-bar"></span>
-                          </span>
-                        ) : (
-                          <span className="bento-sm-play-glyph">▶</span>
-                        )}
-                      </span>
-                      <span className="bento-sm-track-name">{t.track}</span>
-                      <span className="bento-sm-track-album">{t.album}</span>
-                      <span className="bento-sm-pill-tag">{t.tag}</span>
-                    </button>
-                  );
-                })}
-              </div>
+            {/* ── Seedhe Maut Rotation Pills ── */}
+            <div className="bento-sm-pills" role="list" aria-label="Seedhe Maut rotation">
+              {SeedheMautTracks.map((t) => {
+                const isCurrent = activeTrack.id === t.id;
+                return (
+                  <button
+                    key={t.id}
+                    type="button"
+                    role="listitem"
+                    className={`bento-sm-pill-btn ${isCurrent ? "active" : ""}`}
+                    onClick={() => {
+                      setActiveTrack(t);
+                      setShowPlayer(true);
+                    }}
+                    title={`Switch to ${t.track} (${t.album})`}
+                  >
+                    {isCurrent && <span className="bento-sm-dot" aria-hidden="true" />}
+                    <span>{t.track}</span>
+                  </button>
+                );
+              })}
             </div>
 
             <div className="bento-spotify-actions">
@@ -273,6 +257,7 @@ const Hero = () => {
             </div>
           </div>
         </aside>
+        </div>
       </div>
     </section>
   );

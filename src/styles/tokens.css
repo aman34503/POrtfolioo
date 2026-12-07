@@ -4,38 +4,41 @@
 
 :root {
   /* ── Color: Light mode (default) ── */
-  --bg: #f2f0eb;
-  --text: #1a1a1a;
-  --text-secondary: rgba(26, 26, 26, 0.6);
-  --text-muted: #8a8780;
-  --accent: #486581;
-  --accent-hover: #334e68;
-  --border: rgba(26, 26, 26, 0.1);
-  --surface: rgba(26, 26, 26, 0.03);
-  --surface-hover: rgba(26, 26, 26, 0.05);
+  --bg: #f4f1ea;
+  --text: #161615;
+  --text-secondary: rgba(22, 22, 21, 0.72);
+  --text-muted: #706d65;
+  --accent: #2c5282;
+  --accent-hover: #1e3a5f;
+  --accent-soft: rgba(44, 82, 130, 0.08);
+  --border: rgba(22, 22, 21, 0.1);
+  --border-strong: rgba(22, 22, 21, 0.2);
+  --surface: rgba(22, 22, 21, 0.025);
+  --surface-hover: rgba(22, 22, 21, 0.055);
+  --shadow-card-hover: 0 12px 28px -12px rgba(22, 22, 21, 0.12);
 
   /* ── Typography ── */
-  --font-display: 'Instrument Serif', Georgia, serif;
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Newsreader', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', monospace;
 
   /* Display scale */
-  --text-hero: clamp(3rem, 6vw, 5.5rem);
-  --text-h2: clamp(1.5rem, 3vw, 2.25rem);
+  --text-hero: clamp(3rem, 6vw, 5.25rem);
+  --text-h2: clamp(1.6rem, 3vw, 2.25rem);
   --text-h3: clamp(1.125rem, 1.5vw, 1.375rem);
-  --text-body: 1.0625rem; /* 17px */
+  --text-body: 1rem; /* 16px */
   --text-small: 0.875rem; /* 14px */
   --text-xs: 0.75rem; /* 12px */
   --text-mono-label: 0.8125rem; /* 13px */
 
   /* Line heights */
-  --leading-tight: 1.1;
+  --leading-tight: 1.08;
   --leading-snug: 1.3;
   --leading-normal: 1.65;
 
   /* Letter spacing */
-  --tracking-tight: -0.02em;
-  --tracking-normal: 0;
+  --tracking-tight: -0.025em;
+  --tracking-normal: -0.005em;
   --tracking-wide: 0.02em;
   --tracking-wider: 0.05em;
 
@@ -54,14 +57,14 @@
   /* ── Layout ── */
   --max-width: 1140px;
   --content-padding: clamp(20px, 4vw, 40px);
-  --section-padding: clamp(44px, 5.5vw, 64px);
+  --section-padding: clamp(36px, 4.5vw, 52px);
 
-  /* ── Gen-Z Glass & Card System ── */
+  /* ── Glass & Card System ── */
   --card-radius: 16px;
   --card-radius-sm: 10px;
-  --glass-bg: rgba(26, 26, 26, 0.03);
-  --glass-border: rgba(26, 26, 26, 0.08);
-  --glass-hover: rgba(26, 26, 26, 0.06);
+  --glass-bg: rgba(22, 22, 21, 0.03);
+  --glass-border: rgba(22, 22, 21, 0.09);
+  --glass-hover: rgba(22, 22, 21, 0.06);
   --spotify-green: #1db954;
   --spotify-glow: rgba(29, 185, 84, 0.25);
 
@@ -75,15 +78,18 @@
 
 /* ── Color: Dark mode ── */
 html[data-theme="dark"] {
-  --bg: #111111;
-  --text: #f0ede6;
-  --text-secondary: rgba(240, 237, 230, 0.65);
-  --text-muted: #8e8b84;
-  --accent: #8fa3b3;
-  --accent-hover: #a0b4c3;
-  --border: rgba(240, 237, 230, 0.1);
-  --surface: rgba(240, 237, 230, 0.035);
-  --surface-hover: rgba(240, 237, 230, 0.07);
+  --bg: #0e0f11;
+  --text: #f2efe9;
+  --text-secondary: rgba(242, 239, 233, 0.72);
+  --text-muted: #939088;
+  --accent: #7aa7d9;
+  --accent-hover: #9bc0e8;
+  --accent-soft: rgba(122, 167, 217, 0.11);
+  --border: rgba(242, 239, 233, 0.1);
+  --border-strong: rgba(242, 239, 233, 0.22);
+  --surface: rgba(242, 239, 233, 0.03);
+  --surface-hover: rgba(242, 239, 233, 0.065);
+  --shadow-card-hover: 0 14px 32px -12px rgba(0, 0, 0, 0.55);
   --glass-bg: rgba(255, 255, 255, 0.03);
   --glass-border: rgba(255, 255, 255, 0.09);
   --glass-hover: rgba(255, 255, 255, 0.06);

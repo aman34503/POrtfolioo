@@ -32,28 +32,34 @@
   height: 100%;
   object-fit: cover;
   object-position: center 26%;
-  opacity: 0.18;
-  filter: saturate(1.2) contrast(1.08);
+  opacity: 0.09;
+  filter: saturate(0.9) contrast(1.04);
   transform: scale(1.02);
   transition: opacity var(--duration-normal) var(--ease-out);
 }
 
 html[data-theme="dark"] .hero-cover-img {
-  opacity: 0.20;
+  opacity: 0.13;
   mix-blend-mode: screen;
 }
 
 html[data-theme="light"] .hero-cover-img {
-  opacity: 0.20;
+  opacity: 0.09;
   mix-blend-mode: multiply;
-  filter: saturate(0.9) contrast(1.05);
+  filter: saturate(0.75) contrast(1.02);
 }
 
 .hero-cover-vignette {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 50% 32%, transparent 22%, var(--bg) 82%);
+  background: radial-gradient(ellipse at 50% 40%, transparent 15%, var(--bg) 78%);
   pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
 }
 
 .hero-cover-gradient {
@@ -73,9 +79,9 @@ html[data-theme="light"] .hero-cover-img {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
   gap: clamp(28px, 4.5vw, 56px);
-  align-items: start;
+  align-items: center;
   width: 100%;
 }
 
@@ -198,10 +204,11 @@ html[data-theme="dark"] .hero-avail-pill {
 /* ── Name Heading ── */
 .hero-name {
   font-family: var(--font-display);
-  font-size: clamp(3rem, 5.8vw, 4.85rem);
+  font-size: clamp(2.85rem, 5.4vw, 4.5rem);
   font-weight: 400;
   font-style: italic;
-  line-height: 0.95;
+  font-optical-sizing: auto;
+  line-height: 0.98;
   letter-spacing: -0.03em;
   color: var(--text);
   margin-bottom: var(--space-4);
@@ -304,10 +311,7 @@ html[data-theme="dark"] .hero-avail-pill {
   font-size: 0.72rem;
   color: var(--text-muted);
   letter-spacing: var(--tracking-wide);
-  padding: 6px 12px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
+  padding: 2px 0;
   width: fit-content;
   flex-wrap: wrap;
 }
@@ -327,22 +331,28 @@ html[data-theme="dark"] .hero-avail-pill {
   color: var(--border);
 }
 
-/* ── Right Column: Gen-Z Bento Live Dashboard ── */
+/* ── Right Column: Bento Dashboard ── */
 .hero-bento {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--space-3);
   width: 100%;
 }
 
 .bento-card {
-  background: var(--surface);
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--border);
-  border-radius: var(--card-radius);
-  padding: var(--space-5);
+  border-radius: var(--card-radius-sm);
+  padding: var(--space-4) var(--space-5);
   position: relative;
   overflow: hidden;
   transition: border-color var(--duration-normal), box-shadow var(--duration-normal);
+}
+
+html[data-theme="dark"] .bento-card {
+  background: rgba(18, 20, 24, 0.76);
 }
 
 .bento-card:hover {
@@ -378,7 +388,7 @@ html[data-theme="dark"] .bento-card:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-3);
 }
 
 .bento-live-badge {
@@ -394,7 +404,7 @@ html[data-theme="dark"] .bento-card:hover {
 
 .bento-live-text {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: 0.7rem;
   color: var(--text-muted);
   letter-spacing: var(--tracking-wider);
   text-transform: uppercase;
@@ -442,7 +452,7 @@ html[data-theme="dark"] .bento-card:hover {
   display: flex;
   align-items: center;
   gap: var(--space-4);
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-3);
 }
 
 .bento-album-wrapper {
@@ -547,172 +557,57 @@ html[data-theme="dark"] .bento-card:hover {
   letter-spacing: var(--tracking-wide);
 }
 
-/* ── Seedhe Maut Discography Rotation ── */
-.bento-sm-section {
-  margin-bottom: var(--space-4);
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 8px 10px;
+/* ── Seedhe Maut Rotation Pills ── */
+.bento-sm-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: var(--space-3);
   position: relative;
   z-index: 5;
 }
 
-.bento-sm-header {
-  display: flex;
+.bento-sm-pill-btn {
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  margin-bottom: 6px;
-  padding: 0 2px;
-}
-
-.bento-sm-title {
+  gap: 5px;
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: var(--tracking-wider);
-  color: var(--text-muted);
-  font-weight: 600;
-}
-
-.bento-sm-count {
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  color: #1db954;
-  background: rgba(29, 185, 84, 0.1);
-  border: 1px solid rgba(29, 185, 84, 0.25);
+  letter-spacing: var(--tracking-wide);
+  padding: 3px 10px;
   border-radius: 999px;
-  padding: 1px 7px;
-  font-weight: 500;
-}
-
-.bento-sm-tracklist {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  max-height: 154px;
-  overflow-y: auto;
-  padding-right: 2px;
-}
-
-/* Custom scrollbar for tracklist */
-.bento-sm-tracklist::-webkit-scrollbar {
-  width: 4px;
-}
-.bento-sm-tracklist::-webkit-scrollbar-track {
-  background: transparent;
-}
-.bento-sm-tracklist::-webkit-scrollbar-thumb {
-  background: var(--border);
-  border-radius: 4px;
-}
-
-.bento-sm-track-btn {
-  display: grid;
-  grid-template-columns: 16px 1fr auto auto;
-  align-items: center;
-  gap: 8px;
-  width: 100%;
-  text-align: left;
-  padding: 5px 8px;
-  border-radius: 6px;
-  border: 1px solid transparent;
-  background: transparent;
-  cursor: pointer;
-  transition: all var(--duration-fast);
-  color: var(--text);
-}
-
-.bento-sm-track-btn:hover {
-  background: var(--surface-hover);
-  border-color: var(--border);
-}
-
-.bento-sm-track-btn.active {
-  background: rgba(29, 185, 84, 0.08);
-  border-color: rgba(29, 185, 84, 0.32);
-}
-
-.bento-sm-status {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 16px;
-  height: 16px;
-  font-size: 0.65rem;
-}
-
-.bento-sm-play-glyph {
-  font-size: 0.58rem;
-  color: var(--text-muted);
-  opacity: 0.6;
-  transition: opacity 0.2s, color 0.2s;
-}
-
-.bento-sm-track-btn:hover .bento-sm-play-glyph {
-  opacity: 1;
-  color: #1db954;
-}
-
-.bento-sm-bars {
-  display: flex;
-  align-items: flex-end;
-  gap: 1.5px;
-  height: 11px;
-}
-
-.b-bar {
-  width: 2px;
-  background: #1db954;
-  border-radius: 1px;
-  animation: smBarPulse 0.8s ease-in-out infinite alternate;
-}
-
-.b-bar:nth-child(1) { height: 5px; animation-delay: 0.1s; }
-.b-bar:nth-child(2) { height: 11px; animation-delay: 0.3s; }
-.b-bar:nth-child(3) { height: 7px; animation-delay: 0.2s; }
-
-@keyframes smBarPulse {
-  0% { height: 3px; }
-  100% { height: 11px; }
-}
-
-.bento-sm-track-name {
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--text);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.bento-sm-track-btn.active .bento-sm-track-name {
-  color: #1db954;
-  font-weight: 600;
-}
-
-.bento-sm-track-album {
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  color: var(--text-muted);
-  white-space: nowrap;
-}
-
-.bento-sm-pill-tag {
-  font-family: var(--font-mono);
-  font-size: 0.6rem;
-  color: var(--text-muted);
-  background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 1px 5px;
-  text-transform: lowercase;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-out);
 }
 
-.bento-sm-track-btn.active .bento-sm-pill-tag {
-  color: #1db954;
-  border-color: rgba(29, 185, 84, 0.3);
-  background: rgba(29, 185, 84, 0.12);
+.bento-sm-pill-btn:hover {
+  color: var(--text);
+  border-color: var(--border-strong);
+  background: var(--surface-hover);
+}
+
+.bento-sm-pill-btn.active {
+  color: #15803d;
+  border-color: rgba(29, 185, 84, 0.35);
+  background: rgba(29, 185, 84, 0.1);
+  font-weight: 500;
+}
+
+html[data-theme="dark"] .bento-sm-pill-btn.active {
+  color: #4ade80;
+  border-color: rgba(74, 222, 128, 0.35);
+  background: rgba(34, 197, 94, 0.14);
+}
+
+.bento-sm-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #1db954;
+  flex-shrink: 0;
 }
 
 /* ── Actions Row ── */
@@ -787,12 +682,13 @@ html[data-theme="dark"] .bento-card:hover {
 .bento-currently-card {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: 10px;
   padding: var(--space-4) var(--space-5);
 }
 
 .bento-curr-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: 78px 1fr;
   align-items: baseline;
   gap: var(--space-3);
   font-size: var(--text-small);
@@ -800,12 +696,10 @@ html[data-theme="dark"] .bento-card:hover {
 
 .bento-curr-tag {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: 0.7rem;
   color: var(--text-muted);
   letter-spacing: var(--tracking-wider);
   text-transform: uppercase;
-  flex-shrink: 0;
-  width: 72px;
 }
 
 .bento-curr-val {
@@ -832,6 +726,13 @@ html[data-theme="dark"] .bento-card:hover {
 
   .hero-bento {
     max-width: 520px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bento-curr-row {
+    grid-template-columns: 1fr;
+    gap: 2px;
   }
 }
 

@@ -48,12 +48,15 @@ const ContactSection = () => {
           <a href={SocialLinks.github} target="_blank" rel="noopener noreferrer">
             github
           </a>
+          <span className="contact-social-sep" aria-hidden="true">·</span>
           <a href={SocialLinks.linkedin} target="_blank" rel="noopener noreferrer">
             linkedin
           </a>
+          <span className="contact-social-sep" aria-hidden="true">·</span>
           <a href={SocialLinks.twitter} target="_blank" rel="noopener noreferrer">
             x
           </a>
+          <span className="contact-social-sep" aria-hidden="true">·</span>
           <a href={SocialLinks.hashnode} target="_blank" rel="noopener noreferrer">
             hashnode
           </a>

@@ -1,8 +1,9 @@
 export const ExperienceData = [
   {
     id: "freelance-independent-2026",
-    title: "Freelance AI Engineer & Full-Stack",
-    company: "Independent",
+    category: "freelance",
+    title: "FullStack Developer",
+    company: "UpWork",
     date: "2026 - Present",
     duration: "Present",
     description:
@@ -27,6 +28,7 @@ export const ExperienceData = [
   },
   {
     id: "freelance-valiun-todo",
+    category: "freelance",
     title: "Freelance Full-Stack Developer",
     company: "Valiun Ventures",
     date: "2024 - 2025",
@@ -50,7 +52,8 @@ export const ExperienceData = [
   },
   {
     id: 1,
-    title: "Salesforce Developer & DevOps",
+    category: "full-time",
+    title: "Salesforce Developer & Release Engineer",
     company: "TCS",
     date: "April 2024 - Present",
     duration: "Present",
@@ -74,7 +77,8 @@ export const ExperienceData = [
   },
   {
     id: 2,
-    title: "Software Engineer Trainee → Full Stack Developer",
+    category: "full-time",
+    title: "Full Stack Developer",
     company: "Robro Systems",
     date: "May 2023 - April 2024",
     duration: "1 yr",
@@ -99,6 +103,7 @@ export const ExperienceData = [
   },
   {
     id: 3,
+    category: "internship",
     title: "Student Research Associate",
     company: "Indian Institute of Technology, Kanpur",
     date: "Aug 2022 - Sep 2022",
@@ -114,6 +119,7 @@ export const ExperienceData = [
   },
   {
     id: 4,
+    category: "internship",
     title: "React Developer",
     company: "Payonetime",
     date: "May 2022 - Jul 2022",
@@ -129,6 +135,7 @@ export const ExperienceData = [
   },
   {
     id: 5,
+    category: "freelance",
     title: "Freelance Web Developer",
     company: "CodiPhi Solutions",
     date: "Feb 2022 - May 2022",
@@ -144,6 +151,7 @@ export const ExperienceData = [
   },
   {
     id: 6,
+    category: "internship",
     title: "Full Stack Developer Intern",
     company: "Cantilever Labs",
     date: "Nov 2021 - Mar 2022",
@@ -168,6 +176,7 @@ export const ExperienceData = [
   },
   {
     id: 7,
+    category: "internship",
     title: "Frontend Developer Intern",
     company: "Tech Tomatoes",
     date: "Jun 2021 - Aug 2021",

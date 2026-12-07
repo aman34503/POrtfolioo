@@ -24,9 +24,7 @@ const Home = () => {
     <motion.div className="page" {...pageTransition}>
       <Header />
       <main>
-        <div className="page-inner">
-          <Hero />
-        </div>
+        <Hero />
         <Marquee />
         <WhatIDo />
         <SelectedWork />

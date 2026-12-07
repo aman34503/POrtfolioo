@@ -1,4 +1,44 @@
-/* ── Writing Section ── */
+/* ── Writing Section (Minimal Standardized) ── */
+.writing-header-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.writing-header-row .section-heading {
+  margin-bottom: 0;
+}
+
+.writing-header-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.writing-link-sep {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.writing-all-link {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color var(--duration-fast);
+}
+
+.writing-all-link:hover {
+  text-decoration-color: var(--accent);
+}
+
 .writing-list {
   list-style: none;
   padding: 0;
@@ -18,7 +58,7 @@
   justify-content: space-between;
   align-items: center;
   gap: var(--space-5);
-  padding: 14px 0;
+  padding: 11px 0;
   text-decoration: none;
   transition: background-color var(--duration-fast);
 }
@@ -32,7 +72,7 @@
 }
 
 .writing-title {
-  font-size: var(--text-body);
+  font-size: var(--text-small);
   font-weight: 500;
   color: var(--text);
   flex: 1;
@@ -57,28 +97,22 @@
   color: var(--text-muted);
 }
 
-.writing-footer {
-  display: flex;
-  gap: var(--space-5);
-  margin-top: var(--space-4);
+.writing-ext-arrow {
+  color: var(--text-muted);
+  transition: color var(--duration-fast);
 }
 
-.writing-all-link {
-  font-family: var(--font-mono);
-  font-size: var(--text-small);
+.writing-link:hover .writing-ext-arrow {
   color: var(--accent);
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 3px;
-  transition: text-decoration-color var(--duration-fast);
-}
-
-.writing-all-link:hover {
-  text-decoration-color: var(--accent);
 }
 
 /* ── Mobile ── */
 @media (max-width: 768px) {
+  .writing-header-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
   .writing-link {
     flex-direction: column;
     align-items: flex-start;

@@ -15,14 +15,31 @@ const WritingSection = () => {
     return () => { cancelled = true; };
   }, []);
 
-  /* Show max 5 on the homepage */
-  const visiblePosts = posts.slice(0, 5);
+  /* Show top 4 on the homepage for a minimal rhythm */
+  const visiblePosts = posts.slice(0, 4);
 
   return (
     <section className="section writing" id="writing" aria-labelledby="writing-heading">
       <div className="page-inner">
         <span className="section-number">05</span>
-        <h2 className="section-heading" id="writing-heading">writing</h2>
+        <div className="writing-header-row">
+          <h2 className="section-heading" id="writing-heading">writing</h2>
+
+          <div className="writing-header-links">
+            <Link to="/blog" className="writing-all-link">
+              all posts →
+            </Link>
+            <span className="writing-link-sep" aria-hidden="true">·</span>
+            <a
+              href="https://aman004.hashnode.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="writing-all-link"
+            >
+              hashnode ↗
+            </a>
+          </div>
+        </div>
 
         <ul className="writing-list">
           {visiblePosts.map((post, i) => (
@@ -33,33 +50,20 @@ const WritingSection = () => {
                 rel="noopener noreferrer"
                 className="writing-link"
               >
-                <span className="writing-title">{post.title}</span>
+                <span className="writing-title">{post.title.toLowerCase()}</span>
                 <span className="writing-meta">
-                  {post.time}
+                  {(post.time || "").toLowerCase()}
                   {post.brief && (
                     <span className="writing-read-time">
                       {" "}· {Math.max(1, Math.ceil((post.brief?.length || 0) / 200))} min
                     </span>
                   )}
+                  <span className="writing-ext-arrow" aria-hidden="true"> ↗</span>
                 </span>
               </a>
             </li>
           ))}
         </ul>
-
-        <div className="writing-footer">
-          <Link to="/blog" className="writing-all-link">
-            all posts →
-          </Link>
-          <a
-            href="https://aman04.hashnode.dev"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="writing-all-link"
-          >
-            hashnode ↗
-          </a>
-        </div>
       </div>
     </section>
   );

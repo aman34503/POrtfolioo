@@ -1,108 +1,38 @@
 export const ServicesData = [
   {
     id: 1,
-    title: "web development",
-    description: "websites, web apps, the whole stack.",
-    tools: ["react", "next.js", "node", "postgres", "firebase"],
+    title: "full-stack web",
+    description: "web apps, apis & scalable systems.",
+    tools: ["react", "next.js", "node", "python"],
   },
   {
     id: 2,
-    title: "app development",
-    description: "mobile apps, from idea to store.",
-    tools: ["react native", "flutter"],
+    title: "ai & automations",
+    description: "ai agents, workflows & internal tools.",
+    tools: ["n8n", "langchain", "mcp", "fastapi"],
   },
   {
     id: 3,
-    title: "automations",
-    description: "workflows, integrations, internal tools.",
-    tools: ["zapier", "n8n", "custom scripts"],
+    title: "crm & devops",
+    description: "pipelines, ci/cd & cloud deploys.",
+    tools: ["salesforce", "hubspot", "copado", "cloud run"],
   },
   {
     id: 4,
-    title: "product management",
-    description: "scoping, roadmaps, shipping with clients.",
-    tools: ["notion", "linear", "figma"],
-  },
-  {
-    id: 5,
-    title: "crm setup & management",
-    description: "pipelines, automations, data migrations.",
-    tools: ["salesforce", "hubspot", "copado"],
-  },
-  {
-    id: 6,
-    title: "devops",
-    description: "deployments, ci/cd, infrastructure.",
-    tools: ["docker", "github actions", "vercel", "copado"],
-  },
-  {
-    id: 7,
-    title: "writing",
-    description: "technical writing — see the blog.",
-    tools: ["hashnode"],
+    title: "product & mobile",
+    description: "scoping, shipping & mobile apps.",
+    tools: ["react native", "flutter", "figma"],
   },
 ];
 
 export const ProjectsData = [
-  {
-    id: "freelance-independent-2026",
-    year: "2026 – present",
-    project: "freelance ai engineer & full-stack @ independent",
-    slug: null,
-    caseStudyUrl: "#projects-freelance",
-    roles: ["ai", "automation", "full-stack"],
-    description:
-      "AI agents, workflow automation and full-stack tools for document generation, CRM integrations, compliance tracking and secure cloud deployments.",
-    highlights: [
-      "Engineered AI document-generation agents and n8n workflows with human-in-the-loop approvals, processing multi-fund investor statements.",
-      "Built Slack-integrated batch generation platforms, Cloud Run microservices, and keyless remote MCP servers with IAM authorization.",
-      "Hardened enterprise automation security across 14 production workflows, adding webhook authentication and formula-injection defenses.",
-    ],
-    stack: [
-      "Python",
-      "FastAPI",
-      "n8n",
-      "LangChain",
-      "Node.js",
-      "React",
-      "Google Cloud Run",
-      "HubSpot API",
-      "MCP",
-    ],
-    hasCaseStudy: true,
-    link: null,
-    github: null,
-  },
-  {
-    id: "freelance-valiun-todo",
-    year: "2024 – 2025",
-    project: "freelance full-stack developer @ valiun ventures",
-    slug: null,
-    caseStudyUrl: "#projects-valiun",
-    roles: ["dev", "data", "frontend"],
-    description:
-      "AI-powered travel portal, BigQuery analytics dashboard and a responsive travel website, built remotely.",
-    highlights: [
-      "Architected an AI-powered travel portal for intelligent destination discovery, trip planning, and personalized recommendation workflows.",
-      "Engineered a data-driven BigQuery dashboard writing optimized SQL queries to aggregate, filter, and visualize large reporting datasets.",
-      "Built responsive, component-driven travel websites with modern CSS, high performance, and cross-browser mobile compatibility.",
-    ],
-    stack: [
-      "React",
-      "JavaScript",
-      "Node.js",
-      "Google BigQuery",
-      "SQL",
-      "REST APIs",
-    ],
-    hasCaseStudy: true,
-    link: null,
-    github: null,
-  },
+  // ── Full-Time Experience ──
   {
     id: 1,
-    year: "2024 – present",
-    project: "salesforce platform @ tcs",
+    category: "full-time",
+    year: "apr 2024 – present",
+    duration: "present",
+    project: "salesforce developer & release engineer @ tcs",
     slug: "salesforce-platform-tcs",
     roles: ["dev", "devops", "crm"],
     description:
@@ -119,8 +49,10 @@ export const ProjectsData = [
   },
   {
     id: 2,
-    year: "2023 – 2024",
-    project: "full-stack product @ robro systems",
+    category: "full-time",
+    year: "may 2023 – apr 2024",
+    duration: "1 yr",
+    project: "full stack developer @ robro systems",
     slug: "fullstack-ai-robro",
     roles: ["dev", "pm"],
     description:
@@ -135,12 +67,16 @@ export const ProjectsData = [
     link: null,
     github: null,
   },
+
+  // ── Internship Experience ──
   {
     id: 5,
-    year: "2022",
+    category: "internship",
+    year: "aug 2022 – sep 2022",
+    duration: "2 mos",
     project: "research tool @ iit kanpur",
     slug: "iit-kanpur-research",
-    roles: ["dev"],
+    roles: ["research", "dev"],
     description:
       "Automated data harvesting and statistical computation pipelines for academic research teams at IIT Kanpur.",
     highlights: [
@@ -155,7 +91,9 @@ export const ProjectsData = [
   },
   {
     id: "payonetime-2022",
-    year: "2022",
+    category: "internship",
+    year: "may 2022 – jul 2022",
+    duration: "3 mos",
     project: "react developer @ payonetime",
     slug: null,
     roles: ["frontend", "dev"],
@@ -171,22 +109,47 @@ export const ProjectsData = [
     github: null,
   },
   {
-    id: "codiphi-2022",
-    year: "2022",
-    project: "freelance web developer @ codiphi solutions",
+    id: 7,
+    category: "internship",
+    year: "nov 2021 – mar 2022",
+    duration: "5 mos",
+    project: "full stack intern @ cantilever labs",
     slug: null,
     roles: ["full-stack", "dev"],
     description:
-      "Web application engineering, client feature delivery, SQL database schema design, and responsive frontend interfaces.",
+      "Ed-tech learning platform features, user analytics, and high-performance MongoDB query optimization.",
     highlights: [
-      "Developed dynamic single-page web applications and interactive client portals using Vue.js and Node.js.",
-      "Designed normalized relational SQL database schemas and implemented secure RESTful API endpoints.",
+      "Evaluated structure and design of web pages, ensuring seamless cross-browser and cross-platform compatibility.",
+      "Implemented interactive features on the educational platform to enhance student engagement and navigation.",
+      "Collaborated with external engineering teams and integrated Google Analytics tracking to monitor user retention.",
     ],
-    stack: ["Vue.js", "Node.js", "SQL", "JavaScript", "REST APIs"],
+    stack: ["React", "Node.js", "MongoDB", "Analytics"],
+    hasCaseStudy: false,
+    link: null,
+    github: "https://github.com/aman34503",
+  },
+  {
+    id: "tech-tomatoes-2021",
+    category: "internship",
+    year: "jun 2021 – aug 2021",
+    duration: "3 mos",
+    project: "frontend intern @ tech tomatoes",
+    slug: null,
+    roles: ["frontend", "dev"],
+    description:
+      "Modern responsive web development, UI/UX implementation, and client website redesigns with React and Bootstrap.",
+    highlights: [
+      "Developed modern, responsive web interfaces and reusable components using React.js and React-Bootstrap.",
+      "Converted Figma UI/UX designs into pixel-perfect, accessible layouts with cross-browser compatibility.",
+    ],
+    stack: ["React.js", "React-Bootstrap", "JavaScript", "UI/UX Design", "CSS3"],
     hasCaseStudy: false,
     link: null,
     github: null,
   },
+];
+
+export const PersonalProjectsData = [
   {
     id: 3,
     year: "2022",
@@ -238,61 +201,24 @@ export const ProjectsData = [
     link: "https://github.com/aman34503/Resturant-Website",
     github: "https://github.com/aman34503/Resturant-Website",
   },
-  {
-    id: 7,
-    year: "2021 – 2022",
-    project: "platform dev @ cantilever labs",
-    slug: null,
-    roles: ["dev"],
-    description:
-      "Ed-tech learning platform features, user analytics, and high-performance MongoDB query optimization.",
-    highlights: [
-      "Evaluated structure and design of web pages, ensuring seamless cross-browser and cross-platform compatibility.",
-      "Implemented interactive features on the educational platform to enhance student engagement and navigation.",
-      "Collaborated with external engineering teams and integrated Google Analytics tracking to monitor user retention.",
-    ],
-    stack: ["React", "Node.js", "MongoDB", "Analytics"],
-    hasCaseStudy: false,
-    link: null,
-    github: "https://github.com/aman34503",
-  },
-  {
-    id: "tech-tomatoes-2021",
-    year: "2021",
-    project: "frontend developer @ tech tomatoes",
-    slug: null,
-    roles: ["frontend", "dev"],
-    description:
-      "Modern responsive web development, UI/UX implementation, and client website redesigns with React and Bootstrap.",
-    highlights: [
-      "Developed modern, responsive web interfaces and reusable components using React.js and React-Bootstrap.",
-      "Converted Figma UI/UX designs into pixel-perfect, accessible layouts with cross-browser compatibility.",
-    ],
-    stack: ["React.js", "React-Bootstrap", "JavaScript", "UI/UX Design", "CSS3"],
-    hasCaseStudy: false,
-    link: null,
-    github: null,
-  },
 ];
 
 export const ToolsData = {
-  languages: ["javascript", "typescript", "python", "apex", "c++", "sql"],
-  frontend: ["react", "next.js", "vue", "html/css", "lwc", "framer motion"],
-  backend: ["node.js", "express", "flask", "rest/soap apis"],
-  data: ["postgresql", "mongodb", "firebase", "salesforce data cloud", "soql"],
-  devops: ["docker", "github actions", "vercel", "copado"],
-  design: ["figma"],
-  writing: ["hashnode", "notion"],
+  languages: ["javascript", "typescript", "python", "apex", "sql", "c++"],
+  "ai & automation": ["langchain", "n8n", "mcp", "google gemini", "fastapi"],
+  frontend: ["react", "next.js", "tailwind css", "lwc", "framer motion"],
+  "backend & data": ["node.js", "express", "bigquery", "postgresql", "mongodb", "turso / sqlite"],
+  "cloud & crm": ["google cloud run", "salesforce", "hubspot", "copado", "docker", "vercel"],
 };
 
 export const SocialLinks = {
   github: "https://github.com/aman34503",
   linkedin: "https://www.linkedin.com/in/aman-shrivastava04/",
   twitter: "https://twitter.com/Aman_eth1",
-  hashnode: "https://aman04.hashnode.dev",
+  hashnode: "https://aman004.hashnode.dev/",
   email: "aman34503@gmail.com",
   resume: "https://drive.google.com/file/d/1C_Zgycn3VTbuVPSLMEdtiTSddM3EiT86/view?usp=sharing",
-  calendar: "https://cal.com/aman-shrivastava",
+  calendar: "https://cal.com/aman-shrivastava-9g6y8y/30min",
   spotify: "https://open.spotify.com/track/1pLpEdOWbZvbX1s6gOizQC?autoplay_ok=1",
 };
 

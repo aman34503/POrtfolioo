@@ -3,10 +3,29 @@ import { Link, useNavigate } from "react-router-dom";
 import { ProjectsData } from "../../data/SiteData";
 import "./SelectedWork.css";
 
+const TABS = [
+  { id: "full-time", label: "full-time" },
+  { id: "internship", label: "internship" },
+];
+
 const SelectedWork = () => {
   const navigate = useNavigate();
-  // Open newest item by default for discoverability
-  const [expandedId, setExpandedId] = useState(ProjectsData[0]?.id || 1);
+  const [activeTab, setActiveTab] = useState("full-time");
+
+  const filteredExperience = ProjectsData.filter(
+    (item) => item.category === activeTab
+  );
+
+  // Open newest item in the active tab by default for discoverability
+  const [expandedId, setExpandedId] = useState(
+    () => ProjectsData.find((item) => item.category === "full-time")?.id ?? null
+  );
+
+  const handleTabChange = (tabId) => {
+    setActiveTab(tabId);
+    const firstItem = ProjectsData.find((item) => item.category === tabId);
+    setExpandedId(firstItem ? firstItem.id : null);
+  };
 
   const toggleExpand = (id) => {
     setExpandedId((prev) => (prev === id ? null : id));
@@ -33,14 +52,47 @@ const SelectedWork = () => {
     <section className="section selected-work" id="work" aria-labelledby="work-heading">
       <div className="page-inner">
         <span className="section-number">03</span>
-        <h2 className="section-heading" id="work-heading">professional experience</h2>
+        <div className="work-header-row">
+          <h2 className="section-heading" id="work-heading">professional experience</h2>
 
-        <div className="work-list" role="list">
-          {ProjectsData.map((project) => (
+          <div
+            className="work-tabs-bar"
+            role="tablist"
+            aria-label="Filter experience by type"
+          >
+            {TABS.map((tab) => {
+              const count = ProjectsData.filter(
+                (item) => item.category === tab.id
+              ).length;
+              const isActive = activeTab === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  role="tab"
+                  id={`exp-tab-${tab.id}`}
+                  aria-selected={isActive}
+                  aria-controls={`exp-panel-${tab.id}`}
+                  className={`work-tab-btn ${isActive ? "active" : ""}`}
+                  onClick={() => handleTabChange(tab.id)}
+                >
+                  {tab.label} ({count})
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <div
+          className="work-list"
+          role="tabpanel"
+          id={`exp-panel-${activeTab}`}
+          aria-labelledby={`exp-tab-${activeTab}`}
+        >
+          {filteredExperience.map((project) => (
             <article
               key={project.id}
               className={`work-row ${expandedId === project.id ? "work-row--expanded" : ""}`}
-              role="listitem"
             >
               <button
                 type="button"
@@ -49,7 +101,12 @@ const SelectedWork = () => {
                 aria-expanded={expandedId === project.id}
                 aria-controls={`work-detail-${project.id}`}
               >
-                <span className="work-year">{project.year}</span>
+                <span className="work-year">
+                  {project.year}
+                  {project.duration && (
+                    <span className="work-duration"> · {project.duration}</span>
+                  )}
+                </span>
                 <span className="work-project">
                   {project.project}
                   {project.hasCaseStudy && (
@@ -81,7 +138,7 @@ const SelectedWork = () => {
               {expandedId === project.id && (
                 <div className="work-detail" id={`work-detail-${project.id}`}>
                   <p className="work-description">{project.description}</p>
-                  
+
                   {project.highlights && project.highlights.length > 0 && (
                     <ul className="work-highlights">
                       {project.highlights.map((h, i) => (
@@ -96,7 +153,7 @@ const SelectedWork = () => {
                     <span className="work-stack-label">stack:</span>
                     {project.stack.join(" · ")}
                   </div>
-                  
+
                   <div className="work-links-row">
                     {project.caseStudyUrl ? (
                       <a
