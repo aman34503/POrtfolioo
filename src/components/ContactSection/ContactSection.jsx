@@ -18,7 +18,7 @@ const ContactSection = () => {
   return (
     <section className="section contact-section" id="contact" aria-labelledby="contact-heading">
       <div className="page-inner">
-        <span className="section-number">07</span>
+        <span className="section-number">08</span>
         <h2 className="contact-big-heading" id="contact-heading">
           let's work together
         </h2>

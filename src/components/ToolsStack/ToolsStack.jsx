@@ -8,7 +8,7 @@ const ToolsStack = () => {
   return (
     <section className="section tools-stack" id="stack" aria-labelledby="stack-heading">
       <div className="page-inner">
-        <span className="section-number">06</span>
+        <span className="section-number">07</span>
         <h2 className="section-heading" id="stack-heading">tools & stack</h2>
 
         <dl className="tools-grid">

@@ -21,9 +21,14 @@ const Header = () => {
               home
             </Link>
           ) : (
-            <a href="#work" className="header-link">
-              work
-            </a>
+            <>
+              <a href="#work" className="header-link">
+                work
+              </a>
+              <a href="#projects" className="header-link">
+                projects
+              </a>
+            </>
           )}
           <Link to="/blog" className="header-link">
             blog

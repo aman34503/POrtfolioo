@@ -63,14 +63,9 @@ const Hero = () => {
 
             <span className="hero-time-pill" aria-label="Local time in India">
               <span className="hero-dot-indicator">●</span>
-              <span>Bengaluru, IN</span>
+              <span>India</span>
               <span className="hero-pill-sep">/</span>
               <span className="hero-time-val">IST {time}</span>
-            </span>
-
-            <span className="hero-setup-pill" title="Aman's desk setup in Bengaluru">
-              <span className="hero-setup-icon">⚡</span>
-              <span>desk & posters</span>
             </span>
           </div>
 

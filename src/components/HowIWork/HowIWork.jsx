@@ -13,7 +13,7 @@ const HowIWork = () => {
   return (
     <section className="section how-i-work" id="process" aria-labelledby="process-heading">
       <div className="page-inner">
-        <span className="section-number">05</span>
+        <span className="section-number">06</span>
         <h2 className="section-heading" id="process-heading">how i work</h2>
 
         <div className="process-stepper" role="list">

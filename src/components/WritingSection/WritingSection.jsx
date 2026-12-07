@@ -21,7 +21,7 @@ const WritingSection = () => {
   return (
     <section className="section writing" id="writing" aria-labelledby="writing-heading">
       <div className="page-inner">
-        <span className="section-number">04</span>
+        <span className="section-number">05</span>
         <h2 className="section-heading" id="writing-heading">writing</h2>
 
         <ul className="writing-list">

@@ -1,10 +1,66 @@
 export const ExperienceData = [
   {
+    id: "freelance-independent-2026",
+    title: "Freelance AI Engineer & Full-Stack",
+    company: "Independent",
+    date: "2026 - Present",
+    duration: "Present",
+    description:
+      "AI agents, workflow automation and full-stack tools for document generation, CRM integrations, compliance tracking and secure cloud deployments.",
+    highlights: [
+      "Engineered AI document-generation agents and n8n workflows with human-in-the-loop approvals.",
+      "Built Slack-integrated batch generation platforms, Cloud Run microservices, and remote MCP servers.",
+      "Hardened enterprise automation security across 14 production workflows, adding webhook authentication.",
+    ],
+    skills: [
+      "Python",
+      "FastAPI",
+      "n8n",
+      "LangChain",
+      "Node.js",
+      "React",
+      "Google Cloud Run",
+      "HubSpot API",
+      "MCP",
+    ],
+    icon: "briefcase",
+  },
+  {
+    id: "freelance-valiun-todo",
+    title: "Freelance Full-Stack Developer",
+    company: "Valiun Ventures",
+    date: "2024 - 2025",
+    duration: "1 yr",
+    description:
+      "AI-powered travel portal, BigQuery analytics dashboard and a responsive travel website, built remotely.",
+    highlights: [
+      "Architected an AI-powered travel portal for intelligent destination discovery and trip planning.",
+      "Engineered a data-driven BigQuery dashboard writing optimized SQL queries for business reporting.",
+      "Built responsive travel web platforms with reusable React architecture and REST API integrations.",
+    ],
+    skills: [
+      "React",
+      "JavaScript",
+      "Node.js",
+      "Google BigQuery",
+      "SQL",
+      "REST APIs",
+    ],
+    icon: "laptop",
+  },
+  {
     id: 1,
-    title: "Salesforce Developer",
+    title: "Salesforce Developer & DevOps",
     company: "TCS",
     date: "April 2024 - Present",
     duration: "Present",
+    description:
+      "Enterprise CRM architecture, Copado CI/CD release cycles, and modular Lightning Web Components.",
+    highlights: [
+      "Engineered mission-critical enterprise Salesforce integrations, Copado CI/CD release cycles, and modular LWC.",
+      "Established trunk-based CI with Copado and Git, reducing deployment lead time by 40%.",
+      "Built resilient REST/SOAP API endpoints and optimized complex SOQL/SOSL queries across millions of records.",
+    ],
     skills: [
       "Salesforce Apex",
       "Lightning Web Components (LWC)",
@@ -18,16 +74,26 @@ export const ExperienceData = [
   },
   {
     id: 2,
-    title: " Software Engineer Trainee → Full Stack Developer",
+    title: "Software Engineer Trainee → Full Stack Developer",
     company: "Robro Systems",
     date: "May 2023 - April 2024",
     duration: "1 yr",
+    description:
+      "Industrial computer vision telemetry and edge defect inspection dashboard with real-time WebSocket feeds.",
+    highlights: [
+      "Elevated Machine Vision solutions through C++ and JavaScript contributions in counting and inspection projects.",
+      "Created real-time telemetry consoles and live camera inspection dashboards with WebSocket streaming.",
+      "Designed intuitive user interfaces in Figma and built dynamic analytics dashboards using Chart.js and SQL.",
+    ],
     skills: [
+      "React",
+      "Node.js",
       "Artificial Intelligence (AI)",
       "Machine Learning",
-      "Back-End Web Development",
-      "Customer Service",
-      "Front-end Development",
+      "Computer Vision",
+      "WebSockets",
+      "C++",
+      "SQL",
     ],
     icon: "briefcase",
   },
@@ -37,7 +103,13 @@ export const ExperienceData = [
     company: "Indian Institute of Technology, Kanpur",
     date: "Aug 2022 - Sep 2022",
     duration: "2 mos",
-    skills: ["Node.js", "Flask", "Bootstrap", "HTML", "CSS"],
+    description:
+      "Automated data harvesting and statistical computation pipelines for academic research teams at IIT Kanpur.",
+    highlights: [
+      "Developed automated Python Flask backends coupled with custom Node.js scrapers for parameter tuning.",
+      "Implemented fault-tolerant web scrapers with automatic retry backoffs, accelerating data collection 10x.",
+    ],
+    skills: ["Python", "Flask", "Node.js", "Bootstrap", "HTML", "CSS"],
     icon: "python",
   },
   {
@@ -46,7 +118,13 @@ export const ExperienceData = [
     company: "Payonetime",
     date: "May 2022 - Jul 2022",
     duration: "3 mos",
-    skills: ["Node.js", "React.js", "JavaScript"],
+    description:
+      "Fintech web application development, responsive payment interfaces, and client-side transaction state management.",
+    highlights: [
+      "Built responsive payment checkout flows and interactive transaction interfaces with React.js.",
+      "Integrated payment gateway REST APIs and optimized client-side state management.",
+    ],
+    skills: ["Node.js", "React.js", "JavaScript", "REST APIs"],
     icon: "react",
   },
   {
@@ -55,15 +133,27 @@ export const ExperienceData = [
     company: "CodiPhi Solutions",
     date: "Feb 2022 - May 2022",
     duration: "4 mos",
+    description:
+      "Web application engineering, client feature delivery, SQL database schema design, and responsive frontend interfaces.",
+    highlights: [
+      "Developed dynamic single-page web applications and interactive client portals using Vue.js and Node.js.",
+      "Designed normalized relational SQL database schemas and implemented secure RESTful API endpoints.",
+    ],
     skills: ["Node.js", "SQL", "Vue.js", "JavaScript"],
     icon: "file",
   },
   {
     id: 6,
-    title: "Full Stack Developer",
+    title: "Full Stack Developer Intern",
     company: "Cantilever Labs",
-    date: "Dec 2021 - Mar 2022",
-    duration: "4 mos",
+    date: "Nov 2021 - Mar 2022",
+    duration: "5 mos",
+    description:
+      "Ed-tech learning platform features, user analytics, and high-performance MongoDB query optimization.",
+    highlights: [
+      "Evaluated structure and design of web pages, ensuring seamless cross-browser and cross-platform compatibility.",
+      "Implemented interactive features on the educational platform to enhance student engagement and navigation.",
+    ],
     skills: [
       "Node.js",
       "Data Structures",
@@ -78,10 +168,16 @@ export const ExperienceData = [
   },
   {
     id: 7,
-    title: "Frontend Developer",
+    title: "Frontend Developer Intern",
     company: "Tech Tomatoes",
     date: "Jun 2021 - Aug 2021",
     duration: "3 mos",
+    description:
+      "Modern responsive web development, UI/UX implementation, and client website redesigns with React and Bootstrap.",
+    highlights: [
+      "Developed modern, responsive web interfaces and reusable components using React.js and React-Bootstrap.",
+      "Converted Figma UI/UX designs into pixel-perfect, accessible layouts with cross-browser compatibility.",
+    ],
     skills: ["ReactJs", "React-Bootstrap", "UI/UX Design"],
     icon: "laptop",
   },

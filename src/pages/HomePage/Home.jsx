@@ -5,6 +5,7 @@ import Hero from "../../components/Hero/Hero";
 import Marquee from "../../components/Marquee/Marquee";
 import WhatIDo from "../../components/WhatIDo/WhatIDo";
 import SelectedWork from "../../components/SelectedWork/SelectedWork";
+import Projects from "../../components/Projects/Projects";
 import WritingSection from "../../components/WritingSection/WritingSection";
 import HowIWork from "../../components/HowIWork/HowIWork";
 import ToolsStack from "../../components/ToolsStack/ToolsStack";
@@ -29,6 +30,7 @@ const Home = () => {
         <Marquee />
         <WhatIDo />
         <SelectedWork />
+        <Projects />
         <WritingSection />
         <HowIWork />
         <ToolsStack />
